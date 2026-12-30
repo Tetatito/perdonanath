@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ยกโทษให้เค้านะแนท 🥺</title>
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Mali:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--tinta:#23336b;--azul:#5bb8f8;--rosa:#ff8fb3;--nube:#eaf6ff;--blanco:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Mali,Itim,sans-serif;color:var(--tinta);background:linear-gradient(160deg,var(--nube),#ffe3ee);min-height:100vh;overflow-x:hidden;line-height:1.9}
+h1,h2{font-family:Itim,Mali,sans-serif;line-height:1.45;text-align:center}
+img{display:block;max-width:100%}
+
+/* Inicio */
+#inicio{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:56px 40px;overflow:hidden}
+.frases span{position:absolute;white-space:nowrap;font-size:1.15rem;font-weight:700;color:#3f63b8;opacity:.7;animation:pasa 14s linear infinite}
+@keyframes pasa{from{left:100%}to{left:0;transform:translateX(-100%)}}
+.borde span{position:absolute;font-size:1.8rem;z-index:3;animation:sollozo 1.8s ease-in-out infinite}
+@keyframes sollozo{50%{transform:translateY(7px) rotate(10deg)}}
+.centro{position:relative;z-index:2;width:100%;max-width:420px;display:flex;flex-direction:column;align-items:center;gap:22px}
+h1{font-size:clamp(2.6rem,12vw,4rem);text-shadow:0 3px 0 #fff,0 0 18px #fff;animation:entra 1s cubic-bezier(.2,1.6,.4,1) both}
+.foto{padding:9px;background:linear-gradient(135deg,var(--azul),#fff,var(--rosa));border-radius:38px 28px 40px 30px;box-shadow:0 14px 34px #5b8fd855;animation:entra 1s cubic-bezier(.2,1.6,.4,1) both,liquido 7s ease-in-out 1s infinite;width:100%}
+.foto img{width:100%;height:auto;border-radius:inherit}
+.centro .foto{width:78%;animation-delay:.3s,1.3s}
+@keyframes entra{from{opacity:0;transform:scale(.4) translateY(60px)}}
+@keyframes liquido{50%{border-radius:28px 46px 28px 48px}}
+
+/* Botón líquido */
+button{position:relative;overflow:hidden;isolation:isolate;font:700 1.4rem Mali,sans-serif;color:#fff;background:var(--rosa);border:3px solid #fff;padding:12px 44px;cursor:pointer;border-radius:50px 30px 50px 30px;box-shadow:0 10px 26px #ff5f9277,inset 0 -6px 14px #d93f7755,inset 0 6px 10px #fff9;animation:entra 1s .6s both,gota 3s 1.6s ease-in-out infinite}
+button::before{content:"";position:absolute;z-index:-1;width:220%;aspect-ratio:1;left:-60%;top:45%;background:var(--azul);border-radius:42%;animation:gira 5s linear infinite}
+button:focus-visible{outline:4px solid var(--tinta);outline-offset:4px}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes gota{50%{border-radius:30px 55px 32px 52px;transform:scale(1.05)}}
+
+/* Ola de transición */
+#ola{position:fixed;inset:0;z-index:10;background:var(--azul);clip-path:circle(0 at 50% 80%);pointer-events:none;transition:clip-path .9s ease-in-out,opacity .7s;display:flex;align-items:center;justify-content:center;font-size:5rem}
+#ola.llena{clip-path:circle(150% at 50% 80%)}
+#ola.fuera{opacity:0}
+
+/* Carta */
+#carta{display:none;max-width:520px;margin:0 auto;padding:28px 14px 50px}
+.hoja{background:#ffffffd9;border:4px solid #fff;outline:3px dashed var(--rosa);outline-offset:6px;border-radius:40px 28px 44px 30px;padding:30px 20px;box-shadow:0 18px 45px #5b8fd844;display:flex;flex-direction:column;align-items:center;gap:28px;animation:liquido 8s ease-in-out infinite}
+h2{font-size:2rem}
+p{font-size:1.12rem;font-weight:500;text-align:center}
+.fin{font-family:Itim,sans-serif;font-size:2.1rem;text-align:center;line-height:1.5;color:#e0457b}
+.ver{opacity:0;transform:translateY(40px) scale(.92);transition:.8s cubic-bezier(.2,1.4,.4,1)}
+.ver.si{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.frases span{left:8%}}
+</style>
+</head>
+<body>
+
+<section id="inicio">
+  <div class="frases" aria-hidden="true"></div>
+  <div class="borde" aria-hidden="true"></div>
+  <div class="centro">
+    <h1>ยกโทษให้<br>เค้านะแนท<br>ได้โปรด 🥺</h1>
+    <div class="foto"><img src="gatito.jpg" alt="ลูกแมวพนมมือขอโทษ"></div>
+    <button id="mas">ดูเพิ่มเติม 💌</button>
+  </div>
+</section>
+
+<main id="carta">
+  <article class="hoja">
+    <h2 class="ver">ยกโทษให้เค้านะแนท<br>ได้โปรดเถอะนะ 🙏</h2>
+    <div class="foto ver"><img src="perdon.jpg" alt="แมวขาวเศร้า ขอโทษ"></div>
+
+    <p class="ver">ได้โปรดเถอะแนท ยกโทษให้เค้านะ เค้าทำเรื่องโง่ ๆ มาหลายอย่าง แต่เค้าคิดว่าครั้งนี้เป็นสิ่งที่โง่ที่สุดที่เค้าเคยทำ โง่ที่สุดเลย และเค้าไม่อยากเสียแนทไปตลอดกาลเพราะความโง่ของเค้า เค้าเคยทำแบบนั้นมาครั้งหนึ่งแล้ว ไม่อยากทำอีกแล้วต้องเสียแนทไปตลอดกาล ครั้งนี้เป็นความผิดของเค้าทั้งหมด เพราะแบบนั้นเค้าเลยอยากให้แนทยกโทษให้ ได้โปรดนะแนท เค้าไม่อยากให้แนทโกรธเค้าเลย เค้าขอร้องละ</p>
+
+    <div class="foto ver"><img src="llorando.jpg" alt="แมวร้องไห้ คิดถึง"></div>
+
+    <p class="ver">แนท ได้โปรดยกโทษให้เค้านะะะ เค้ายอมรับว่าครั้งนี้เค้าเองที่โง่ โง่จริง ๆ แต่ได้โปรดอย่าทิ้งเค้าไปเลยนะ แล้วก็ไม่อยากให้แนทคิดว่าเค้าเบื่อแนทหรืออะไรแบบนั้น แม้แต่ตอนที่แนทส่งข้อความมาทั้งที่ยังโกรธ เค้าก็ยังดีใจ ไม่ใช่เพราะแนทโกรธนะ แต่เพราะเค้ารู้ว่าเค้ายังมีแนทอยู่ ทุกครั้งที่แนทบอกรักเค้า ถึงจะดูไม่ออก แต่ข้างในเค้าละลายไปเลย เพราะแบบนี้เค้าถึงขอให้แนทยกโทษให้เค้านะ</p>
+
+    <div class="foto ver"><img src="carita.jpg" alt="หน้าร้องไห้โฮ"></div>
+
+    <p class="ver">แนท เค้าอยู่ต่อไปโดยไม่มีแนทไม่ได้หรอก เค้ารักแนทมากจริง ๆ มาก มาก มาก เพราะแบบนั้นเค้าเลยไม่อยากเสียแนทไป เค้าจะปรับปรุงทุกอย่างที่แนทไม่ชอบในตัวเค้า หมายถึงทุกเรื่องของเค้าเลย แต่ได้โปรดนะแนท เค้าขอร้อง ยกโทษให้เค้าเถอะ เค้าไม่อยากให้แนทโกรธเค้า แม้แต่นิดเดียว ได้โปรดดดดดดดด เค้าไม่ชอบเห็นแนทโกรธเค้าเลย หัวใจดวงน้อย ๆ ของเค้ามันแตกสลาย 💔 ขอโทษที่ทำให้แนทรู้สึกแย่นะ</p>
+
+    <h2 class="ver">สุขสันต์ปีใหม่นะที่รัก 🎆</h2>
+    <p class="ver">ไหน ๆ ก็เขียนจดหมายขอให้แนทยกโทษให้แล้ว เค้ารู้มาว่าแนทจะได้ฉลองปีใหม่ก่อนเค้า เค้าขอให้แนทเจอแต่สิ่งดี ๆ นะที่รัก และเพราะแบบนี้เค้าเลยขอให้แนทยกโทษให้ เค้าไม่อยากให้ปีใหม่เริ่มต้นขึ้นทั้งที่แนทยังโกรธเค้าอยู่ ได้โปรดนะ เค้าอยากให้ปีหน้าเป็นปีที่ดีที่สุดของแนท ขอให้มีแต่เรื่องดี ๆ เกิดขึ้น ทุกอย่างราบรื่น จิตใจเข้มแข็งขึ้น ลืมเรื่องร้าย ๆ ไป และเป็นแนทคนใหม่ในทางที่ดีนะ</p>
+
+    <div class="foto ver"><img src="perrito.jpg" alt="ลูกหมาถือดอกกุหลาบ"></div>
+    <p class="fin ver">เค้ารักแนทนะ<br>3 ล้านเลย ❤️</p>
+  </article>
+</main>
+
+<div id="ola" aria-hidden="true">🥺</div>
+
+<script>
+const frases=["แนท ยกโทษให้เค้านะ","ได้โปรดเถอะนะ","เค้าขอร้องละ แนท"];
+const fondo=document.querySelector(".frases");
+for(let i=0;i<12;i++){
+  const s=document.createElement("span");
+  s.textContent=frases[i%3];
+  s.style.top=(2+i*8.2)+"%";
+  s.style.animationDuration=(11+i%4*3)+"s";
+  s.style.animationDelay=-(i*2.7)+"s";
+  fondo.appendChild(s);
+}
+const borde=document.querySelector(".borde"),caras=["😭","🥺","😢"];
+const puntos=[];
+for(let x=2;x<=88;x+=17.2) puntos.push([x+"%","6px"],[x+"%","calc(100% - 56px)"]);
+for(let y=11;y<=85;y+=12.3) puntos.push(["4px",y+"%"],["calc(100% - 40px)",y+"%"]);
+puntos.forEach(([x,y],i)=>{
+  const s=document.createElement("span");
+  s.textContent=caras[i%3];
+  s.style.cssText=`left:${x};top:${y};animation-delay:${-i*.23}s`;
+  borde.appendChild(s);
+});
+const ola=document.getElementById("ola");
+document.getElementById("mas").onclick=e=>{
+  e.target.disabled=true;
+  ola.classList.add("llena");
+  setTimeout(()=>{
+    document.getElementById("inicio").style.display="none";
+    document.getElementById("carta").style.display="block";
+    scrollTo(0,0);
+    ola.classList.add("fuera");
+    const ojo=new IntersectionObserver(v=>v.forEach(x=>{if(x.isIntersecting)x.target.classList.add("si")}),{threshold:.1});
+    document.querySelectorAll(".ver").forEach(el=>ojo.observe(el));
+  },1000);
+};
+</script>
+</body>
+</html>
